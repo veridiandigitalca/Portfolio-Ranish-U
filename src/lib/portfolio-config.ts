@@ -1,8 +1,8 @@
 import resume from '@/assets/resume.pdf.asset.json';
-import blackDesktop from '@/assets/black-diamond-desktop.webp.asset.json';
-import blackMobile from '@/assets/black-diamond-mobile.webp.asset.json';
-import veridianDesktop from '@/assets/veridian-desktop.webp.asset.json';
-import veridianMobile from '@/assets/veridian-mobile.webp.asset.json';
+import blackDesktop from '@/assets/black-diamond-desktop.webp';
+import blackMobile from '@/assets/black-diamond-mobile.webp';
+import veridianDesktop from '@/assets/veridian-desktop.webp';
+import veridianMobile from '@/assets/veridian-mobile.webp';
 
 export const portfolioConfig = {
   name: 'Ranish Umasuthan',
