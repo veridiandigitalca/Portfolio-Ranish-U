@@ -1,4 +1,4 @@
-import resume from '@/assets/resume.pdf.asset.json';
+import resume from '@/assets/Ranish_Umasuthan_Resume (1).pdf';
 import blackDesktop from '@/assets/black-diamond-desktop.webp';
 import blackMobile from '@/assets/black-diamond-mobile.webp';
 import veridianDesktop from '@/assets/veridian-desktop.webp';
@@ -13,7 +13,7 @@ export const portfolioConfig = {
   carnaticSectionEnabled: false,
   canonicalUrl: '',
   contactEndpoint: '', // Optional public form service endpoint; never put a private key here.
-  resumeUrl: resume.url,
+  resumeUrl: resume,
   links: {
     linkedin: 'https://ca.linkedin.com/in/ranish-umasuthan',
     github: 'https://github.com/23Ranish',
